@@ -32,8 +32,8 @@ The project follows a native-first approach, prioritizing official WordPress, AC
 | Component | Technology |
 |---|---|
 | Primary language | PHP |
-| Development runtime | PHP 8.6 |
-| Target compatibility | PHP 8.1–8.6, subject to validation |
+| Development runtime | PHP 8.5.13 |
+| Target compatibility | PHP 8.1–8.5, subject to validation |
 | CMS | WordPress |
 | Custom fields | Advanced Custom Fields (Free) |
 | Protocol | Model Context Protocol (MCP) |
